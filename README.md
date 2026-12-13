@@ -170,23 +170,6 @@ while True:
 
 ---
 
----
-
-## 📅 My Journey
-
-<div align="center">
-
-| Milestone | Details |
-|:---|:---|
-| 🎂 Birth Year | 2014 |
-| 💻 Started Programming | Age 11 |
-| 🚀 Experience | 1.5+ Years |
-| 🐍 Main Language | Python |
-
-**Started coding at 11 — Building, Learning, and Improving Every Day!**
-
-</div>
-
 <!-- ===================== CONTACT ===================== -->
 
 ## 🌐 Connect With Me
