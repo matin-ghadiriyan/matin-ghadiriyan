@@ -43,7 +43,7 @@ My main interests include:
 ### Languages
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=python,html,css,js,php" alt="Programming languages"/>
+<img src="https://skillicons.dev/icons?i=python,html,css,js" alt="Programming languages"/>
 </p>
 
 ### Frameworks and Libraries
