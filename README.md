@@ -5,7 +5,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:302B63,100:24243E&height=220&section=header&text=Mohammad%20Matin&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Python%20%7C%20Flask%20%7C%20Full-Stack%20Development&descAlignY=58&animation=fadeIn"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=650&lines=Python+Developer;Flask+Backend+Developer;Building+Reusable+Python+Libraries;Focused+on+Clean+and+Maintainable+Code" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=650&lines=Python+Developer;Flask+Backend+Developer;Full+Stack+Web+Developer;Building+Reusable+Python+Libraries;Focused+on+Clean+and+Maintainable+Code" alt="Typing SVG"/>
 
 <br/>
 
