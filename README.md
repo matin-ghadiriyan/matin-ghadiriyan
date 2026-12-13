@@ -3,15 +3,15 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090A1A,50:14213D,100:00D4FF&height=220&section=header&text=MATIN%20GHADIRIYAN&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Python%20%7C%20Full-Stack%20Developer&descSize=19&descAlignY=58&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:302B63,100:24243E&height=220&section=header&text=Mohammad%20Matin&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Python%20Developer%20%7C%20Full%20Stack%20Developer&descAlignY=58&animation=fadeIn"/>
 
-<br>
+<a href="https://github.com/matin-ghadiriyan">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=Python+Developer;Flask+Developer;Building+Decorix;Learning+and+Building+Every+Day" alt="Typing SVG"/>
+</a>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2500&pause=900&color=00D4FF&center=true&vCenter=true&width=750&height=60&lines=Welcome+to+my+GitHub+profile!;Python+Developer+%F0%9F%90%8D;Flask+%26+Full-Stack+Developer;Creator+of+Decorix;Building+things+that+matter." />
+<br/>
 
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=matin-ghadiriyan&label=PROFILE+VIEWS&color=00D4FF&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=matin-ghadiriyan&label=PROFILE+VIEWS&color=302B63&style=for-the-badge" />
 
 </div>
 
@@ -19,124 +19,133 @@
 
 <!-- ===================== ABOUT ME ===================== -->
 
-# 👨‍💻 About Me
+## 👨‍💻 About Me
 
 ```python
 class Matin:
+
     def __init__(self):
-        self.name = "Matin Ghadiriyan"
-        self.role = "Python & Full-Stack Developer"
-        self.languages = [
+        self.name = "Mohammad Matin"
+        self.username = "matin-ghadiriyan"
+        self.role = "Python Developer"
+        self.focus = [
             "Python",
-            "JavaScript",
-            "HTML",
-            "CSS"
-        ]
-        self.backend = [
             "Flask",
-            "SQLAlchemy",
-            "MySQL"
+            "Full Stack Development",
+            "Software Architecture"
         ]
-        self.tools = [
-            "Git",
-            "GitHub",
-            "VS Code"
-        ]
-        self.current_project = "Decorix"
-        self.goal = "Becoming a better software engineer"
 
     def say_hi(self):
-        return "Thanks for visiting my profile! 🚀"
-
-
-me = Matin()
-print(me.say_hi())
+        return "Thanks for visiting my GitHub profile!"
 ```
 
-- 🐍 I enjoy building applications with Python.
-- ⚙️ Interested in backend architecture and clean code.
-- 🌐 Working with Flask and modern web technologies.
-- 🧩 Building reusable tools and developer libraries.
-- 🚀 Always experimenting, learning and improving.
-- 💡 I believe good software is about more than just writing code.
+- 🐍 Python developer interested in backend development.
+- 🌐 Working with Flask and web technologies.
+- 🛠️ Building practical Python tools and libraries.
+- 📚 Always learning new concepts and improving my skills.
+- 🎯 Interested in clean code, maintainability and software design.
 
 ---
 
 <!-- ===================== TECH STACK ===================== -->
 
-# 🛠️ Tech Stack
+## 🧰 Tech Stack
 
-### Languages
+### Programming Languages
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,html,css,js" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,php" />
 </p>
 
-### Backend & Database
+### Frameworks & Libraries
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=flask,mysql,sqlite" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flask,selenium" />
 </p>
 
-### Tools & Development
+### Database & Tools
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,windows" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode,windows" />
 </p>
 
 ---
 
-<!-- ===================== FEATURED PROJECTS ===================== -->
+<!-- ===================== PROJECTS ===================== -->
 
-# 🚀 Featured Projects
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+
+<h3 align="center">Decorix</h3>
 
 <div align="center">
 
 <a href="https://github.com/matin-ghadiriyan/Decorix">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=matin-ghadiriyan&repo=Decorix&theme=tokyonight&hide_border=true" />
-</a>
-
-<a href="https://github.com/matin-ghadiriyan/Faratar">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=matin-ghadiriyan&repo=Faratar&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=matin-ghadiriyan&repo=Decorix&theme=tokyonight&hide_border=true"/>
 </a>
 
 </div>
 
-### ⚙️ Decorix
+A Python decorators library focused on reusable functionality and practical tools.
 
-A Python library focused on decorators and reusable functionality.
+</td>
 
-### 🌐 Faratar
+<td width="50%">
 
-A web application built with Flask and related technologies.
-
----
-
-<!-- ===================== GITHUB STATISTICS ===================== -->
-
-# 📊 GitHub Statistics
+<h3 align="center">Faratar</h3>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=matin-ghadiriyan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" />
+<a href="https://github.com/matin-ghadiriyan/Faratar">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=matin-ghadiriyan&repo=Faratar&theme=tokyonight&hide_border=true"/>
+</a>
+
+</div>
+
+A school-oriented web application built with Flask.
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ===================== GITHUB STATS ===================== -->
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://ghstats.dev/api/card?username=matin-ghadiriyan&theme=tokyonight" />
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matin-ghadiriyan&layout=compact&theme=tokyonight&hide_border=true" />
 
-<br><br>
+</div>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=matin-ghadiriyan&theme=tokyonight&hide_border=true" />
+---
+
+<!-- ===================== ACTIVITY GRAPH ===================== -->
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://gitshine.com/graph?username=matin-ghadiriyan&theme=tokyo-night&hide_border=true&area=true" />
 
 </div>
 
 ---
 
-<!-- ===================== CONTRIBUTION GRAPH ===================== -->
+<!-- ===================== TROPHIES ===================== -->
 
-# 📈 Contribution Activity
+## 🏆 GitHub Achievements
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=matin-ghadiriyan&theme=tokyo-night&hide_border=true&area=true" />
+<img src="https://gitshine.com/trophy?username=matin-ghadiriyan&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8" />
 
 </div>
 
@@ -144,36 +153,45 @@ A web application built with Flask and related technologies.
 
 <!-- ===================== DEVELOPER MINDSET ===================== -->
 
-# 🧠 My Developer Mindset
+## 💡 Developer Mindset
 
-```text
-Clean Code       > Quick Hacks
-Understanding    > Copy & Paste
-Consistency      > Motivation
-Real Projects    > Just Tutorials
-Problem Solving  > Memorization
+```python
+while True:
+    learn()
+    build()
+    improve()
+    repeat()
 ```
+
+- Write readable and maintainable code.
+- Understand problems before implementing solutions.
+- Build projects to improve practical experience.
+- Focus on quality rather than unnecessary complexity.
 
 ---
 
-<!-- ===================== CONNECT ===================== -->
+<!-- ===================== CONTACT ===================== -->
 
-# 🌐 Connect With Me
+## 🌐 Connect With Me
 
 <div align="center">
 
 <a href="https://github.com/matin-ghadiriyan">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<br><br>
-
-**Thanks for visiting my profile!**
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=500&lines=Keep+Learning.;Keep+Building.;Keep+Improving." />
+<a href="https://github.com/matin-ghadiriyan/Decorix">
+  <img src="https://img.shields.io/badge/Decorix-302B63?style=for-the-badge&logo=python&logoColor=white"/>
+</a>
 
 </div>
 
-<!-- ===================== FOOTER ===================== -->
+---
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:14213D,100:090A1A&height=130&section=footer" />
+<div align="center">
+
+### ⭐ Thanks for visiting my profile!
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243E,50:302B63,100:0F0C29&height=120&section=footer"/>
+
+</div>
